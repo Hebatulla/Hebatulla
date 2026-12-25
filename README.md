@@ -32,4 +32,4 @@
 ## 💌 Say hello
 <p align="center"><a href="https://linkedin.com/in/hebatulla-omer-689a1527a"><img src="https://img.shields.io/badge/LinkedIn-6E2227?style=for-the-badge" alt="LinkedIn" /></a> <a href="mailto:hebaomer271@icloud.com"><img src="https://img.shields.io/badge/Email-8A5A3B?style=for-the-badge" alt="Email" /></a></p>
 
-<p align="center"><sub>Adapted from the <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> on GitSkins</sub></p>
+
